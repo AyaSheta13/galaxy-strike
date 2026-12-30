@@ -1,0 +1,41 @@
+# Unity generated
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+*.csproj
+*.sln
+*.slnx
+*.pidb
+*.booproj
+*.apk
+*.aab
+*.unitypackage
+sysinfo.txt
+crashlytics-build.properties
+
+# Editors
+.vs/
+.vscode/
+.idea/
+.gradle/
+
+# Auto-recovery scenes
+/Assets/_Recovery/
+/Assets/_Recovery.meta
+
+# Third-party assets. They are licensed for use in the game, not for sharing
+# in a public repository, so they stay on the development machine.
+/Assets/AssetProviderForAll/
+/Assets/AssetProviderForAll.meta
+/Assets/Imported Assets/
+/Assets/Imported Assets.meta
+/Assets/Tree_Packs/
+/Assets/Tree_Packs.meta
+/Assets/TextMesh Pro/
+/Assets/TextMesh Pro.meta
